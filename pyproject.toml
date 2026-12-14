@@ -127,5 +127,5 @@ docs = [
     "enum-tools[sphinx]>=0.13.0",
     "myst-parser>=3.0.1",
     "pallets-sphinx-themes>=2.3.0",
-    "sphinx>=7.1.2,<9",  # <9: enum-tools 0.13 cannot import from Sphinx 9
+    "sphinx>=7.1.2,<10",  # <9: enum-tools 0.13 cannot import from Sphinx 9
 ]
